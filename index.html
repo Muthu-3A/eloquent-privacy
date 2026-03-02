@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — Eloquent</title>
+  <style>
+    :root {
+      --bg: #0f0f12;
+      --surface: #18181c;
+      --text: #e8e6e3;
+      --text-muted: #9b9894;
+      --accent: #7c6cf9;
+      --accent-dim: rgba(124, 108, 249, 0.15);
+      --border: #2a2a2e;
+    }
+    * { box-sizing: border-box; }
+    body {
+      font-family: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      margin: 0;
+      padding: 2rem 1.5rem 4rem;
+      max-width: 720px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    h1 {
+      font-size: 1.75rem;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      margin: 0 0 0.25rem;
+    }
+    .meta {
+      color: var(--text-muted);
+      font-size: 0.9rem;
+      margin-bottom: 2.5rem;
+    }
+    h2 {
+      font-size: 1.15rem;
+      font-weight: 600;
+      color: var(--text);
+      margin: 2rem 0 0.75rem;
+      padding-bottom: 0.35rem;
+      border-bottom: 1px solid var(--border);
+    }
+    h2:first-of-type { margin-top: 0; }
+    h3 {
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      margin: 1.25rem 0 0.5rem;
+    }
+    p {
+      margin: 0 0 0.85rem;
+      color: var(--text);
+    }
+    ul {
+      margin: 0 0 0.85rem;
+      padding-left: 1.35rem;
+    }
+    li { margin-bottom: 0.35rem; }
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    a:hover { text-decoration: underline; }
+    code {
+      font-size: 0.9em;
+      background: var(--surface);
+      padding: 0.15em 0.4em;
+      border-radius: 4px;
+      border: 1px solid var(--border);
+    }
+    .intro {
+      background: var(--accent-dim);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1.25rem 1.35rem;
+      margin-bottom: 2rem;
+    }
+    .contact-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1.25rem 1.35rem;
+      margin-top: 2rem;
+    }
+    .contact-box p:last-child { margin-bottom: 0; }
+  </style>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&display=swap" rel="stylesheet">
+</head>
+<body>
+  <h1>Eloquent</h1>
+  <p class="meta">Privacy Policy · Last updated: March 2026</p>
+
+  <div class="intro">
+    <p><strong>Eloquent</strong> is a speaking and communication coaching app. You can practice with prompts, record audio, get AI feedback on precision, presence, and calibration, follow lessons, and take part in a 30-day challenge. This Privacy Policy explains how we collect, use, and protect your personal information when you use Eloquent.</p>
+    <p>This policy applies to Eloquent on <strong>iOS</strong>, <strong>Android</strong>, and <strong>Web</strong>. By accessing or using Eloquent, you agree to the practices described below.</p>
+  </div>
+
+  <h2>1. Data We Collect</h2>
+  <p>We collect data in the following categories:</p>
+
+  <h3>1.1 Account &amp; Identity (from sign-in)</h3>
+  <p>When you sign in with <strong>Google</strong> or <strong>Sign in with Apple</strong>, we receive:</p>
+  <ul>
+    <li>Firebase UID (unique user identifier)</li>
+    <li>Identity provider (Google or Apple) and provider user ID</li>
+    <li>Email address (when provided by the provider; Apple may offer “Hide My Email”)</li>
+    <li>Display name</li>
+  </ul>
+  <p>This data is stored in app state and persisted locally on your device (e.g. SharedPreferences or account JSON).</p>
+
+  <h3>1.2 Onboarding &amp; Profile (user-provided)</h3>
+  <p>Information you give us during onboarding or in your profile may include:</p>
+  <ul>
+    <li><strong>Coaching context:</strong> Goals, why you want to improve, pain points, symptoms, primary/target axis, axis levels</li>
+    <li><strong>Profile details:</strong> Name, age, gender, industry</li>
+    <li><strong>Referral:</strong> Referral source (e.g. google, facebook, instagram, tiktok, x), referral or promo code</li>
+    <li><strong>Custom context:</strong> Free text you add to personalize your coach</li>
+    <li><strong>Progress metadata:</strong> Completed prompt hashes and “prompts recycled” count (for UX; we do not store full prompt text for this)</li>
+    <li>First-joined date; onboarding and progress state; device ID (for API and analytics)</li>
+  </ul>
+  <p>Some of this information (goals, pain points, custom context) may be sensitive. We use it only to provide and personalize the service and protect it with the same security measures we apply to other personal data.</p>
+
+  <h3>1.3 Usage &amp; Progress</h3>
+  <ul>
+    <li>Progress and completion state; 30-day challenge skip/complete counts; lesson attempts</li>
+    <li>Prompt generation, prompt outcomes, and similar in-app events (for analytics)</li>
+  </ul>
+
+  <h3>1.4 Audio &amp; Coaching Content</h3>
+  <ul>
+    <li><strong>Voice recordings</strong> that you upload to our backend for analysis</li>
+    <li><strong>Prompt text</strong>, your rewrites, and optional user context (e.g. profile summary) that you send to our backend for feedback and challenge generation</li>
+  </ul>
+  <p>Our backend receives: audio files, prompt text, profile/profile summary, device ID, original and improved text for feedback, and your Firebase ID token (for authentication). The backend uses LLMs and audio processing to provide coaching. We do <strong>not</strong> use your content to train AI models.</p>
+
+  <h2>2. How We Use Your Data</h2>
+  <p>We use your data to:</p>
+  <ul>
+    <li><strong>Provide the service:</strong> Account, profile, audio, feedback, prompts, progress, and coaching features</li>
+    <li><strong>Personalize:</strong> Use your profile and custom context to tailor prompts and coach responses</li>
+    <li><strong>Analytics and improvement:</strong> Understand usage and improve the product (e.g. via PostHog and any internal diagnostic endpoints)</li>
+    <li><strong>Subscriptions and support:</strong> Process payments and link purchases to your account (e.g. via RevenueCat and app stores)</li>
+    <li><strong>Security and abuse prevention:</strong> Authenticate you (e.g. Firebase Auth, backend auth) and protect our service</li>
+  </ul>
+
+  <h2>3. Where Data Is Stored &amp; Who Receives It</h2>
+
+  <h3>3.1 On Your Device</h3>
+  <p>Account data, profile, progress, and preferences (e.g. SharedPreferences) are stored locally on your device.</p>
+
+  <h3>3.2 Our Backend</h3>
+  <p>Our servers receive and process: audio files, transcripts/rewrites, profile-derived context, device ID, and your Firebase ID token for authentication.</p>
+
+  <h3>3.3 Third-Party Services</h3>
+  <ul>
+    <li><strong>Firebase (Google):</strong> Authentication (email, UID, provider). See <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase Privacy</a> and <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>.</li>
+    <li><strong>PostHog:</strong> Product analytics (e.g. events like <code>signed_in</code>, <code>prompt_generate</code>, <code>prompt_outcome</code>, <code>study_lesson_attempt</code>, and screen names). Hosted in the EU (<code>eu.i.posthog.com</code>). See <a href="https://posthog.com/privacy" target="_blank" rel="noopener">PostHog Privacy</a> and their data processing terms.</li>
+    <li><strong>RevenueCat:</strong> Subscription and purchase state; app user ID (e.g. Firebase UID) for linking purchases. See <a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener">RevenueCat Privacy</a> and subprocessor documentation.</li>
+    <li><strong>Apple:</strong> Sign in with Apple and App Store (including in-app purchases). Apple may provide a private relay email (“Hide My Email”). See <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple Privacy Policy</a>.</li>
+    <li><strong>Google:</strong> Google Sign-In and Google Play (including in-app purchases). See <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>.</li>
+  </ul>
+  <p>If we use an internal debug or ingest endpoint in production (e.g. for diagnostics or usage), we may send such data to our own servers; we will process it in line with this policy.</p>
+
+  <h3>3.4 We Do Not Sell Your Data</h3>
+  <p>We do not sell or rent your personal information to third parties.</p>
+
+  <h2>4. Where We Process Data</h2>
+  <p>Data may be processed in the region where our backend and service providers operate. For example, PostHog analytics are processed in the EU (eu.i.posthog.com). Firebase, RevenueCat, and our backend may operate in other regions (e.g. the US). Where we or our processors transfer data outside your region (e.g. from the EEA), we rely on appropriate safeguards such as Standard Contractual Clauses (SCCs) where required by law.</p>
+
+  <h2>5. Data Retention</h2>
+  <p>We retain data only as long as needed for the purposes in this policy:</p>
+  <ul>
+    <li><strong>Audio and transcripts/rewrites:</strong> Retained on our backend for up to <strong>90 days</strong> after processing (e.g. for support and quality), then securely deleted. We do not use this content to train AI models.</li>
+    <li><strong>Profile and account data:</strong> Until you delete your account or ask us to delete your data; thereafter we remove or anonymize it except where we must retain it for legal reasons.</li>
+    <li><strong>Analytics:</strong> Retained according to our analytics provider’s (e.g. PostHog’s) configuration and our data processing agreements.</li>
+  </ul>
+  <p>After account deletion, your data is securely removed or anonymized unless we are legally required to keep it.</p>
+
+  <h2>6. Your Rights</h2>
+  <p>Depending on your location (e.g. GDPR in the EEA, CCPA in California), you may have the right to:</p>
+  <ul>
+    <li><strong>Access &amp; portability:</strong> Request access to or a copy of your personal data</li>
+    <li><strong>Correction:</strong> Have inaccurate data corrected</li>
+    <li><strong>Deletion:</strong> Request deletion of your account and data</li>
+    <li><strong>Restriction:</strong> Limit how we process your data in certain cases</li>
+    <li><strong>Opt-out of analytics:</strong> Use in-app or device settings (e.g. limit ad tracking, or our opt-out if offered) where applicable</li>
+    <li><strong>Withdraw consent:</strong> Where processing is based on consent, you may withdraw it at any time</li>
+  </ul>
+  <p>To exercise these rights or ask questions about your data, contact us at <a href="mailto:eloquentapp2@gmail.com">eloquentapp2@gmail.com</a>. We will respond within the timeframes required by applicable law.</p>
+
+  <h2>7. Children</h2>
+  <p>Eloquent is not directed at children under 13 (or under 16 in some jurisdictions). We do not knowingly collect personal data from users in those age groups. If you believe we have collected such data, please contact us at <a href="mailto:eloquentapp2@gmail.com">eloquentapp2@gmail.com</a> and we will delete it.</p>
+
+  <h2>8. Data Security</h2>
+  <p>We use industry-standard measures to protect your data (e.g. encryption, access controls, secure APIs). No system is completely secure; we cannot guarantee absolute security but we work to protect your information.</p>
+
+  <h2>9. Cookies and Similar Technologies</h2>
+  <p>On web and where applicable, we use cookies and similar technologies for authentication, preferences, and analytics. You can manage cookie preferences in your browser or device settings.</p>
+
+  <h2>10. Third-Party Links</h2>
+  <p>Eloquent may link to external sites or services. We are not responsible for their privacy practices. We recommend reading their privacy policies before sharing information with them.</p>
+
+  <h2>11. Changes to This Policy</h2>
+  <p>We may update this Privacy Policy to reflect changes in our practices or the law. We will notify you of material changes (e.g. in the app or by email) and will post the updated policy here. Your continued use of Eloquent after changes constitutes acceptance of the updated policy. We encourage you to review this page periodically.</p>
+
+  <h2>12. Contact</h2>
+  <div class="contact-box">
+    <p>For privacy-related requests, questions, or to exercise your rights:</p>
+    <p><strong>Email:</strong> <a href="mailto:eloquentapp2@gmail.com">eloquentapp2@gmail.com</a></p>
+    <p>We will handle your request in line with applicable data protection laws.</p>
+  </div>
+</body>
+</html>
